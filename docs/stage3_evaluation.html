@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stage 3: Comprehensive Evaluation</title>
+    <style>
+        :root {
+            --bg-color: #ffffff; 
+            --card-bg: #fdfdfd;
+            --text-color: #333;
+            --border-color: #dee2e6;
+            --shadow-color: rgba(0, 0, 0, 0.05);
+            --accent-color-eval: #28a745;
+            --font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        body {
+            font-family: var(--font-family);
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 50vh;
+        }
+        .architecture-container {
+            width: 100%;
+            max-width: 900px;
+        }
+        .stage {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 4px 12px var(--shadow-color);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+        }
+        .stage h2 {
+            margin-top: 0;
+            font-size: 1.4rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid var(--border-color);
+            font-weight: 500;
+            color: var(--accent-color-eval);
+        }
+        .eval-paths {
+            display: flex;
+            gap: 1rem;
+        }
+        .component {
+            background-color: #ffffff;
+            border: 1px solid #e9ecef;
+            border-radius: 6px;
+            padding: 1rem;
+            flex: 1;
+            text-align: center;
+        }
+        .component strong {
+            display: block;
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            color: #495057;
+        }
+        .sub-components {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 0.75rem;
+            padding-left: 0.75rem;
+            text-align: left;
+            border-left: 2px dashed var(--border-color);
+        }
+    </style>
+</head>
+<body>
+    <div class="architecture-container">
+        <div class="stage evaluation">
+            <h2>Stage 3: Comprehensive Evaluation</h2>
+            <div class="eval-paths">
+                <div class="component">
+                    <strong>Path A: Paired Evaluation</strong>
+                    <div class="sub-components">
+                       <p><b>Dataset:</b> UIEB</p>
+                       <p><b>Process:</b> Enhanced vs. GT</p>
+                       <p><b>Metrics:</b> PSNR, SSIM</p>
+                    </div>
+                </div>
+                <div class="component">
+                    <strong>Path B: Downstream Task</strong>
+                    <div class="sub-components">
+                       <p><b>Task:</b> Object Detection</p>
+                       <p><b>Process:</b> mAP on Raw vs. Enhanced</p>
+                       <p><b>Metrics:</b> mAP@0.5, P, R</p>
+                    </div>
+                </div>
+                <div class="component">
+                    <strong>Path C: SOTA Comparison</strong>
+                    <div class="sub-components">
+                       <p><b>Methods:</b> FUnIE-GAN, etc.</p>
+                       <p><b>Process:</b> Fair comparison</p>
+                       <p><b>Output:</b> Perf. Tables</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

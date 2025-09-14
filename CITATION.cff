@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+authors:
+  - family-names: "Kuang"
+    given-names: "Zhekun"
+    email: "Kuangzhekun@gmail.com"
+title: "Lightweight and Efficient Underwater Image Enhancement"
+version: 1.0.0
+date-released: 2025-09-14
+repository-code: "https://github.com/kuangzhekun/your-repo-name-here" # <-- TODO: Replace with actual URL
+license: MIT
